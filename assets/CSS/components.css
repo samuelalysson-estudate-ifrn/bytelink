@@ -1,4 +1,4 @@
-/* BytrLink - Componentes reutilizáveis */
+/* ByteLink - Componentes reutilizáveis */
 
 /* Navbar */
 .navbar {
@@ -1074,7 +1074,7 @@
 .ticket-progress__step--done { background: var(--success); }
 .ticket-progress__step--current { background: var(--primary); }
 
-/* === Landing BytrLink (home) === */
+/* === Landing ByteLink (home) === */
 
 .hero-v2 {
   position: relative;

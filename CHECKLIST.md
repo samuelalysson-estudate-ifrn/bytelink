@@ -1,4 +1,4 @@
-# Checklist — BytrLink (produção)
+# Checklist — ByteLink (produção)
 
 Use junto com o [README.md](README.md). Itens já feitos na versão demo estão marcados.
 
@@ -23,7 +23,7 @@ Use junto com o [README.md](README.md). Itens já feitos na versão demo estão 
 - [ ] Confirmar URLs reais do Facebook e Instagram (`index.html`)
 - [ ] Trocar CNPJ, endereço e telefones fictícios
 - [ ] Logo definitiva e favicon `.ico` otimizado
-- [ ] Revisar nome **BytrLink** vs **ByteLink** em todo o site
+- [x] Nome da marca padronizado como **ByteLink** em todo o site
 
 ### Backend
 

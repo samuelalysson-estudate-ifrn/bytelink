@@ -1,4 +1,4 @@
-# BytrLink — Site Corporativo ISP
+# ByteLink — Site Corporativo ISP
 
 Site institucional **SPA** (Single Page Application) para operadora de internet, em HTML, CSS e JavaScript vanilla, com identidade visual no Rio Grande do Norte.
 
@@ -257,5 +257,5 @@ Projeto demonstrativo — licença **MIT**.
 
 ---
 
-**BytrLink Telecomunicações** — CNPJ fictício: 12.345.678/0001-90  
+**ByteLink Telecomunicações** — CNPJ fictício: 12.345.678/0001-90  
 Natal/RN — WhatsApp: (84) 9 9999-9999 — `suporte@bytelink.com.br`

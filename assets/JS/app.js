@@ -54,7 +54,7 @@
       setTimeout(() => main.classList.remove('page-transition-in'), 300);
 
       currentRoute = route;
-      document.title = `BytrLink | ${route.charAt(0).toUpperCase() + route.slice(1).replace('-', ' ')}`;
+      document.title = `ByteLink | ${route.charAt(0).toUpperCase() + route.slice(1).replace('-', ' ')}`;
       setActiveNav(route);
       ByteLink.refreshIcons();
       ByteLink.initReveal();
